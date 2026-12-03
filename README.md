@@ -208,7 +208,7 @@ g++ FCFS.cpp -o fcfs
 
 ### Ragini Telange
 
-Computer Science Student
+Computer Engineering Student
 
 GitHub: https://github.com/Ragini-telange
 
